@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>AI Safety Assistant | LabPilot AI</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<nav>
+
+<div class="logo">🤖 LabPilot AI</div>
+
+<ul>
+
+<li><a href="index.html">Home</a></li>
+
+<li><a href="chemistry.html">Chemistry</a></li>
+
+<li><a href="physics.html">Physics</a></li>
+
+<li><a href="biology.html">Biology</a></li>
+
+</ul>
+
+</nav>
+
+<section class="hero">
+
+<h1>🤖 AI Laboratory Safety Assistant</h1>
+
+<p>Analyze laboratory safety, calculate safety scores and generate professional safety reports.</p>
+
+</section>
+
+<section>
+
+<h2>Personal Information</h2>
+
+<input type="text" id="researcher" placeholder="Researcher Name" style="width:100%;padding:15px;margin:10px 0;">
+
+<input type="text" id="experiment" placeholder="Experiment Name" style="width:100%;padding:15px;margin:10px 0;">
+
+<input type="text" id="chemical" placeholder="Chemical Name" style="width:100%;padding:15px;margin:10px 0;">
+
+</section>
+
+<section>
+
+<h2>Laboratory PPE Checklist</h2>
+
+<label><input type="checkbox" id="gloves" class="checkItem"> Gloves</label><br><br>
+
+<label><input type="checkbox" id="goggles" class="checkItem"> Safety Goggles</label><br><br>
+
+<label><input type="checkbox" id="labcoat" class="checkItem"> Lab Coat</label><br><br>
+
+<label><input type="checkbox" id="shoes" class="checkItem"> Closed Shoes</label><br><br>
+
+<label><input type="checkbox" id="fumehood" class="checkItem"> Fume Hood Used</label>
+
+<br><br>
+
+<button onclick="calculateSafetyScore()">Calculate Safety Score</button>
+
+<button onclick="complianceScore()">Compliance Score</button>
+
+<button onclick="smartSafetyAssistant()">AI Recommendation</button>
+
+</section>
+
+<section>
+
+<h2>Results</h2>
+
+<div id="scoreResult"></div>
+
+<br>
+
+<div id="complianceResult"></div>
+
+<br>
+
+<div id="aiAdvice"></div>
+
+</section>
+
+<section>
+
+<h2>Generate Laboratory Report</h2>
+
+<button onclick="generateReport()">Generate Report</button>
+
+<button onclick="printReport()">Print Report</button>
+
+<button onclick="downloadReport()">Download Report</button>
+
+<button onclick="copyReport()">Copy Report</button>
+
+<br><br>
+
+<div id="reportResult"></div>
+
+</section>
+
+<section>
+
+<h2>Ask LabPilot AI</h2>
+
+<input
+
+type="text"
+
+id="aiQuestion"
+
+placeholder="Example: What PPE is required for acid handling?"
+
+style="width:100%;padding:15px;">
+
+<br><br>
+
+<button onclick="askAI()">
+
+Ask AI
+
+</button>
+
+<br><br>
+
+<div id="aiAnswer"></div>
+
+</section>
+
+<section>
+
+<h2>Laboratory Dashboard</h2>
+
+<div class="module-grid">
+
+<div class="module-card">
+
+<h3>Chemicals</h3>
+
+<h1 id="chemCount">0</h1>
+
+</div>
+
+<div class="module-card">
+
+<h3>Physics Equipment</h3>
+
+<h1 id="physicsCount">0</h1>
+
+</div>
+
+<div class="module-card">
+
+<h3>Biology Records</h3>
+
+<h1 id="biologyCount">0</h1>
+
+</div>
+
+<div class="module-card">
+
+<h3>Total Database</h3>
+
+<h1 id="totalCount">0</h1>
+
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<h2>Laboratory Safety Tip</h2>
+
+<div id="tip"></div>
+
+</section>
+
+<section>
+
+<h2>Current Date & Time</h2>
+
+<div id="clock"></div>
+
+</section>
+
+<section>
+
+<button onclick="toggleDarkMode()">
+
+🌙 Toggle Dark Mode
+
+</button>
+
+<button onclick="resetForm()">
+
+🔄 Reset
+
+</button>
+
+</section>
+
+<footer>
+
+<p>
+
+© 2026 LabPilot AI | AI Safety Assistant
+
+</p>
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Chemistry Lab | LabPilot AI</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<nav>
+
+<div class="logo">🧪 LabPilot AI</div>
+
+<ul>
+
+<li><a href="index.html">Home</a></li>
+
+<li><a href="physics.html">Physics</a></li>
+
+<li><a href="biology.html">Biology</a></li>
+
+<li><a href="ai.html">AI Assistant</a></li>
+
+</ul>
+
+</nav>
+
+<section class="hero">
+
+<h1>Chemistry Laboratory</h1>
+
+<p>Search chemicals and get complete laboratory safety information.</p>
+
+</section>
+
+<section>
+
+<h2>Chemical Hazard Checker</h2>
+
+<input
+type="text"
+id="chemical"
+placeholder="Enter Chemical Name..."
+onkeyup="showSuggestions()"
+style="width:100%;padding:15px;font-size:18px;border-radius:10px;border:1px solid #ccc;"
+>
+
+<div
+id="suggestions"
+style="background:white;border-radius:10px;margin-top:5px;">
+</div>
+
+<br><br>
+
+<button onclick="searchChemistry()">
+
+Search Chemical
+
+</button>
+
+<button onclick="recommendPPE()">
+
+Recommended PPE
+
+</button>
+
+<button onclick="emergencyGuide()">
+
+Emergency Guide
+
+</button>
+
+<button onclick="analyzeRisk()">
+
+AI Risk Analysis
+
+</button>
+
+<button onclick="clearAll()">
+
+Clear
+
+</button>
+
+</section>
+
+<section>
+
+<h2>Results</h2>
+
+<div id="result"></div>
+
+<br>
+
+<div id="riskAnalysis"></div>
+
+</section>
+
+<section>
+
+<h2>Quick Safety Tips</h2>
+
+<ul>
+
+<li>Always wear gloves before handling chemicals.</li>
+
+<li>Read the Safety Data Sheet (SDS).</li>
+
+<li>Never smell chemicals directly.</li>
+
+<li>Always use a fume hood for volatile chemicals.</li>
+
+<li>Keep flammable chemicals away from heat sources.</li>
+
+<li>Label every chemical container.</li>
+
+<li>Dispose of chemical waste properly.</li>
+
+<li>Wash your hands after laboratory work.</li>
+
+</ul>
+
+</section>
+
+<footer>
+
+<p>
+
+© 2026 LabPilot AI | Chemistry Laboratory Module
+
+</p>
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
